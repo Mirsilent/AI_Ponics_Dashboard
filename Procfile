@@ -1,0 +1,1 @@
+web: gunicorn AI-Ponics-Dashboard-.wsgi --log-file -

@@ -1,0 +1,23 @@
+# Django-specific ignores
+*.log
+*.pot
+*.pyc
+__pycache__/
+media/
+static/
+
+# Virtual environment
+../env/
+
+# Ignore sensitive data
+.config
+
+# Ignore IDE/editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
